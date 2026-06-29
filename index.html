@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>portifolio</title>
+</head>
+
+<body>
+    <div class="particulas"></div>
+
+
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#formação" class="menu-link">formação</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">projetos</a>
+            </li>
+            <li>
+                <a href="#contatos" class="menu-link">contato</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="formação" class="cabecalho">
+        <img src="./img/thata2.jpg" alt="Foto da Thaline Castro" class="foto-perfil">
+        <h1>Thaline Castro</h1>
+        <p class="cabecalho-sub-titulo">estudante de ADS em formação</p>
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Olá sou desenvolvedor Front End e gosto muito desse mundo de programação ! sou aluna do segundo semestre
+                da curso de ADS na faculdade Uninter aqui em Santo André.
+            </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus projetos</h2>
+        <div class="projetos-caixa">
+
+            <div class="projetos-card">
+                <img src="./img/gatoooooo.png" alt="projeto1" class="projetos-img">
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Site de adoção de gatos</h3>
+                    <p class="paragrafo-projetos">Site para adoção de felinos, ajude a dar um lar para os nossos
+                        amiguinhos
+                    </p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="./img/chuteiraaaa.png" alt="projeto2" class="projetos-img">
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Loja de chuteiras</h3>
+                    <p class="paragrafo-projetos">Loja virtual e moderna, para você fã de Futebol</p>
+                </div>
+            </div>
+
+
+            <div class="projetos-card">
+                <img src="./img/mateeeeee.png" alt="projeto2" class="projetos-img">
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Loja de erva mate</h3>
+                    <p class="paragrafo-projetos">Bah tchê ! venha conhecer nossa loja de erva mate e acessorios para o
+                        seu tradicional chimarrão</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos"></section>
+    <form
+      action="https://formsubmit.co/thalinecastro590@gmail.com.br"
+      method="POST"
+      class="form"
+    >
+      <label for="name">Nome</label>
+      <input type="text" name="name" id="name" required />
+      <label for="email">E-mail</label>
+      <input type="email" name="email" id="email" required />
+      <label for="message">Mensagem</label>
+      <textarea name="message" id="message" required></textarea>
+      <input type="hidden" name="_captcha" value="false" />
+      <input
+        type="hidden"
+        name="_next"
+        value="https://file:///C:/Users/Pichau/Documents/portifolio/index.html?#sobre/obrigado"
+      />
+      <button type="submit">Enviar</button>
+
+      
+    </form>
+</body>
+
+</html>
